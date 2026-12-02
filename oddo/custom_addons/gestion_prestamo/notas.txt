@@ -1,1 +1,1 @@
-python odoo/odoo-bin --config=odoo-dev.conf -u equipoprestamos -d equipoprestamos_dev --stop-after-init
+python odoo/odoo-bin --config=odoo-dev.conf -u equipoprestamos -d --stop-after-init
