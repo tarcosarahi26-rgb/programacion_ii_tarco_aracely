@@ -9,6 +9,7 @@
     'data': [
         'security/ir.model.access.csv',
         'views/views.xml',
+        'views/ingredientes_views.xml',
     ],
     'license': 'LGPL-3',
 }

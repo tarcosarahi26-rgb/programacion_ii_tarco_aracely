@@ -6,7 +6,6 @@
       <field name="arch" type="xml">
         <list string="Productos de panadería">
           <field name="name"/>
-          <field name="ingredientes"/>
           <field name="precio"/>
           <field name="stock"/>
           <field name="currency_id" invisible="1"/>
@@ -22,7 +21,6 @@
           <sheet>
             <group>
               <field name="name"/>
-              <field name="ingredientes"/>
               <field name="precio"/>
               <field name="stock"/>
               <field name="currency_id" invisible="1"/>
