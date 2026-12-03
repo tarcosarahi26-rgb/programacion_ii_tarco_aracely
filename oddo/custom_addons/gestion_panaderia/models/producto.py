@@ -8,7 +8,6 @@ class Producto(models.Model):
     _order = 'name'
 
     name = fields.Char(string='Nombre del producto', required=True)
-    ingredientes = fields.Text(string='Ingredientes', required=True)
     precio = fields.Monetary(
         string='Precio',
         currency_field='currency_id',
