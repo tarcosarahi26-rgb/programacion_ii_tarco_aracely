@@ -7,9 +7,12 @@
     'application': True,
     'depends': ['base'],
     'data': [
+        'data/secuencia_pedido.xml',
         'security/ir.model.access.csv',
         'views/views.xml',
         'views/ingredientes_views.xml',
+        'views/categorias_views.xml',
+        'views/pedidos_views.xml',
     ],
     'license': 'LGPL-3',
 }
