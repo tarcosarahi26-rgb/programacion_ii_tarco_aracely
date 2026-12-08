@@ -1,3 +1,5 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 access_gestion_panaderia_producto,Acceso a productos de panadería,model_gestion_panaderia_producto,base.group_user,1,1,1,1
 access_gestion_panaderia_ingrediente,Acceso a ingredientes de panadería,model_gestion_panaderia_ingrediente,base.group_user,1,1,1,1
+access_gestion_panaderia_categoria,Acceso a categorías de panadería,model_gestion_panaderia_categoria,base.group_user,1,1,1,1
+access_gestion_panaderia_pedido,Acceso a pedidos de panadería,model_gestion_panaderia_pedido,base.group_user,1,1,1,1

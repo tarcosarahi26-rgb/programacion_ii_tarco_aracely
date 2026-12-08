@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="gestion_panaderia_pedido_view_list" model="ir.ui.view">
+        <field name="name">gestion_panaderia.pedido.view.list</field>
+        <field name="model">gestion_panaderia.pedido</field>
+        <field name="arch" type="xml">
+            <list string="Pedidos">
+                <field name="name"/>
+                <field name="fecha_pedido"/>
+                <field name="cliente"/>
+                <field name="producto_id"/>
+                <field name="cantidad"/>
+                <field name="total"/>
+                <field name="estado"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="gestion_panaderia_pedido_view_form" model="ir.ui.view">
+        <field name="name">gestion_panaderia.pedido.view.form</field>
+        <field name="model">gestion_panaderia.pedido</field>
+        <field name="arch" type="xml">
+            <form string="Pedido">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="cliente"/>
+                            <field name="fecha_pedido"/>
+                            <field name="estado"/>
+                        </group>
+                        <group>
+                            <field name="producto_id"/>
+                            <field name="cantidad"/>
+                            <field name="precio_unitario"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="total" readonly="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="notas"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_gestion_panaderia_pedido" model="ir.actions.act_window">
+        <field name="name">Pedidos</field>
+        <field name="res_model">gestion_panaderia.pedido</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_gestion_panaderia_pedido"
+              name="Pedidos"
+              parent="gestion_panaderia_menu_root"
+              action="action_gestion_panaderia_pedido"
+              sequence="40"/>
+</odoo>

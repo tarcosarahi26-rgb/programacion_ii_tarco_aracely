@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="gestion_panaderia_categoria_view_list" model="ir.ui.view">
+        <field name="name">gestion_panaderia.categoria.view.list</field>
+        <field name="model">gestion_panaderia.categoria</field>
+        <field name="arch" type="xml">
+            <list string="Categorías">
+                <field name="name"/>
+                <field name="descripcion"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="gestion_panaderia_categoria_view_form" model="ir.ui.view">
+        <field name="name">gestion_panaderia.categoria.view.form</field>
+        <field name="model">gestion_panaderia.categoria</field>
+        <field name="arch" type="xml">
+            <form string="Categoría">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="active"/>
+                        <field name="descripcion"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_gestion_panaderia_categoria" model="ir.actions.act_window">
+        <field name="name">Categorías</field>
+        <field name="res_model">gestion_panaderia.categoria</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_gestion_panaderia_categoria"
+              name="Categorías"
+              parent="gestion_panaderia_menu_root"
+              action="action_gestion_panaderia_categoria"
+              sequence="30"/>
+</odoo>

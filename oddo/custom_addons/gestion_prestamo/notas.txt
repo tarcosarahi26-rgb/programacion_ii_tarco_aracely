@@ -1,1 +1,5 @@
-python odoo/odoo-bin --config=odoo-dev.conf -u equipoprestamos -d --stop-after-init
+para actualizar el modulo
+python odoo/odoo-bin --config=odoo-dev.conf -u equipo_prestamos -d odoo19_dev --stop-after-init
+
+para actualizar el modulo
+python odoo/odoo-bin --config=odoo-dev.conf -u equipo_prestamos -d odoo19_dev --stop-after-init

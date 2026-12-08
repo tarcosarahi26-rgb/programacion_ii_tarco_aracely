@@ -4,9 +4,9 @@
     <!-- ① Vista de lista: cómo se ve la tabla de equipos -->
     <record id="equipo_prestamos_marca_view_list" model="ir.ui.view">
         <field name="name">equipo.prestamos.marca.view.list</field>
-        <field name="model">equipo.prestamos.marca</field>
+        <field name="model">equipo.marcas</field>
         <field name="arch" type="xml">
-            <list string="Marcas"
+            <list string="Marcas">
                 <field name="codigo"/>
                 <field name="name"/>
                 
@@ -17,7 +17,7 @@
     <!-- ② Vista de formulario: cómo se ve la ficha de un equipo -->
     <record id="equipo_prestamos_marca_view_form" model="ir.ui.view">
         <field name="name">equipo.prestamos.marca.view.form</field>
-        <field name="model">equipo.prestamos.marca</field>
+        <field name="model">equipo.marcas</field>
         <field name="arch" type="xml">
             <form string="Marca">
                 <sheet>
@@ -45,7 +45,7 @@
          El menú ④ la referencia por este id. -->
     <record id="action_equipo_prestamos_marca" model="ir.actions.act_window">
         <field name="name">Marca</field>
-        <field name="res_model">equipo.prestamos.marca</field>
+        <field name="res_model">equipo.marcas</field>
         <field name="view_mode">list,form</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">

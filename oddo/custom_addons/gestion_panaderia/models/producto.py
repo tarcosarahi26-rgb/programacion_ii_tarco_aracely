@@ -21,6 +21,10 @@ class Producto(models.Model):
         default=lambda self: self.env.company.currency_id,
     )
     stock = fields.Integer(string='Stock', required=True, default=0)
+    categoria_id = fields.Many2one(
+        'gestion_panaderia.categoria',
+        string='Categoría',
+    )
 
     @api.constrains('precio', 'stock')
     def _check_precio_stock(self):
