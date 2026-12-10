@@ -190,3 +190,59 @@ def dominio_equipos(categoria=None, solo_disponibles=False):
         if solo_disponibles:
             filtro.append(('estado', '=', 'disponible'))
     return self.env['equipo.prestamos.equipo'].search(filtro)
+
+
+
+
+
+
+
+def dominio_equipos(categoria=None, solo_disponibles=False):
+    filtro=[]
+    if categoria:
+        filtro.append(('categoria', '=', categoria))
+    if solo_disponibles:
+        filtro.append(('estado', '=', 'disponible'))
+    return env['equipo.prestamos.equipo'].search(filtro)
+
+
+
+
+Etiqueta=env['equipo.prestamos.etiqueta']
+Etiqueta.create([{'name':'Equipo de oficina', 'codigo': 'eq011', 'descripcion': 'descripcion equipos de oficina'}, {'name': 'Mesas de oficina', 'codigo': ... # cortado en la imagen
+env.cr.commit()
+
+
+equipo=Equipo.browse(1)
+>>> equipo.write({'name':'laptop ABC'})
+True
+>>> env.cr.commit()
+
+
+Equipo.search([('categoria','=','otro')]).write({'estado': 'mantenimiento'})
+True
+>>> env.cr.commit()
+
+
+Etiqueta.create([{'name':'Equipo de oficina', 'codigo': 'eq011', 'descripcion': 'descripcion equipos de oficina'}])
+
+Etiqueta.create([
+    'name':'Monitor SAMNCUM 55 PULGADAS', 
+    'codigo': 'mon021', 
+    'categoria': 'otro',
+    'prestamo_ids': [
+        Command.create({'solicitante_id':1, 'fecha_prestamo': '2026-12-01'}),
+        Command.create({'solicitante_id':2, 'fecha_prestamo': '2026-12-12'}),
+    ]
+
+])
+
+ Equipo.search_read([('estado','=','disponible')], ['name','codigo','categoria'])
+
+
+
+ env['equipo.prestamos.prestamo']read.group(
+        domain=[],
+        groupby=['estado'],
+        aggregate={'id': 'count'},
+ )]
