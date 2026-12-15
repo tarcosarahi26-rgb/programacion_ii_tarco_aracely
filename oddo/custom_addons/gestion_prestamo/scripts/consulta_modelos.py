@@ -246,3 +246,18 @@ Etiqueta.create([
         groupby=['estado'],
         aggregate={'id': 'count'},
  )]
+
+env['equipo.prestamos.prestamo']._read_group(
+    domain=[('estado', '!=', 'devuelto')],
+    groupby=['solicitante_id', 'fecha_prestamo:month'],
+    aggregates=['id:count'],
+)
+contador = env['equipo.prestamos.prestamo']._read_group(
+    domain=[('estado', '!=', 'devuelto')],
+    groupby=['solicitante_id', 'fecha_prestamo:month'],
+    aggregates=['id:count'],
+)
+
+Prestamo._read_group(domain=[],groupby=[],aggregates=['dias_atraso:sum'])
+Prestamo._read_group(domain=[],groupby=[],aggregates=['dias_atraso:avg'])
+Prestamo._read_group(domain=[],groupby=[],aggregates=['dias_atraso:min','dias_atraso:max'])
