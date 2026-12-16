@@ -8,3 +8,4 @@ python odoo/odoo-bin --config=odoo-dev.conf -u equipo_prestamos -d odoo19_dev --
 
 
 exec(open(/home/alumnos/Documents/programacion_ii_tarco_aracely/oddo/custom_addons/gestion_prestamo/scripts/2_listar_equipos.py').read())
+ 
